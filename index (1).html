@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michel Lustig Wilheim | Supply Chain, Technology &amp; Transformation</title>
+<meta name="description" content="Yale MBA and hands-on engineer who owned supply chain, technology and transformation for a BRL 7bn retailer. BRL 107M incremental revenue, ~100M items under RFID, BRL 64M CAPEX delivered.">
+<meta property="og:title" content="Michel Lustig Wilheim | Supply Chain, Technology &amp; Transformation">
+<meta property="og:description" content="Fifteen years across Accenture, C&A Brazil and applied AI. From the business case through the code that ships.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#101619">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f766e'/><text x='16' y='22' font-family='Inter,sans-serif' font-weight='800' font-size='15' fill='%23fff' text-anchor='middle'>MW</text></svg>">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f7f5f0;
+  --glow-1:rgba(15,118,110,.18);
+  --glow-2:rgba(180,83,9,.12);
+
+  --surface:rgba(255,255,255,.82);
+  --surface-strong:#ffffff;
+  --surface-2:rgba(255,255,255,.74);
+  --hero-bg:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.68));
+  --hero-card-bg:rgba(255,255,255,.76);
+  --chip-bg:rgba(255,255,255,.7);
+  --tabsbar-bg:rgba(247,245,240,.78);
+  --tab-hover-bg:rgba(255,255,255,.64);
+  --button-bg:rgba(255,255,255,.78);
+  --search-bg:rgba(255,255,255,.8);
+
+  --ink:#1e293b;
+  --inverse-ink:#ffffff;
+  --muted:#64748b;
+  --line:rgba(30,41,59,.13);
+
+  --accent:#0f766e;
+  --accent-2:#b45309;
+  --accent-soft:rgba(15,118,110,.10);
+  --accent-soft-2:rgba(180,83,9,.10);
+  --accent-ink:#0b5e57;
+  --accent-deep:#0a4f49;
+  --amber-ink:#92400e;
+  --accent-line:rgba(15,118,110,.16);
+  --accent-line-strong:rgba(15,118,110,.42);
+  --focus-ring:rgba(15,118,110,.18);
+  --mark-bg:rgba(250,204,21,.55);
+
+  --shadow:0 24px 80px rgba(15,23,42,.12);
+  --shadow-card:0 18px 58px rgba(15,23,42,.07);
+  --shadow-tabs:0 10px 36px rgba(15,23,42,.06);
+  --shadow-tab-selected:0 10px 22px rgba(15,23,42,.18);
+
+  --radius-lg:28px; --radius-md:18px; --radius-sm:12px; --max:1160px;
+}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101619;
+  --glow-1:rgba(45,212,191,.14);
+  --glow-2:rgba(251,191,36,.09);
+  --surface:rgba(24,31,34,.85);
+  --surface-strong:#1c2529;
+  --surface-2:rgba(28,36,40,.8);
+  --hero-bg:linear-gradient(135deg,rgba(30,39,43,.92),rgba(22,29,32,.7));
+  --hero-card-bg:rgba(26,34,38,.78);
+  --chip-bg:rgba(255,255,255,.06);
+  --tabsbar-bg:rgba(16,22,25,.8);
+  --tab-hover-bg:rgba(255,255,255,.08);
+  --button-bg:rgba(255,255,255,.06);
+  --search-bg:rgba(255,255,255,.06);
+  --ink:#e6ebe9; --inverse-ink:#101619; --muted:#93a5a2;
+  --line:rgba(230,235,233,.14);
+  --accent:#2dd4bf; --accent-2:#fbbf24;
+  --accent-soft:rgba(45,212,191,.14); --accent-soft-2:rgba(251,191,36,.12);
+  --accent-ink:#7dd3c8; --accent-deep:#99f6e4; --amber-ink:#fcd34d;
+  --accent-line:rgba(45,212,191,.24); --accent-line-strong:rgba(45,212,191,.5);
+  --focus-ring:rgba(45,212,191,.22); --mark-bg:rgba(250,204,21,.32);
+  --shadow:0 24px 80px rgba(0,0,0,.5);
+  --shadow-card:0 18px 58px rgba(0,0,0,.35);
+  --shadow-tabs:0 10px 36px rgba(0,0,0,.3);
+  --shadow-tab-selected:0 10px 22px rgba(0,0,0,.45);
+}
+html[data-theme="dark"] mark{color:#101619}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{max-width:100%;overflow-x:hidden}
+body{
+  margin:0;min-height:100vh;line-height:1.55;color:var(--ink);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(circle at top left,var(--glow-1),transparent 30rem),
+    radial-gradient(circle at 90% 5%,var(--glow-2),transparent 28rem),
+    var(--bg);
+}
+a{color:inherit}
+p,li,h1,h2,h3,strong,span,a,.button,.chip,.tab{overflow-wrap:anywhere;word-break:normal}
+
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:var(--ink);color:var(--inverse-ink);padding:.75rem 1rem;border-radius:999px;transition:top 160ms ease}
+.skip-link:focus{top:1rem}
+.shell{width:min(var(--max),calc(100% - 32px));margin:0 auto;padding:32px 0 64px}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.75fr);gap:28px;align-items:stretch;margin-top:16px;padding:32px;border:1px solid var(--line);border-radius:var(--radius-lg);background:var(--hero-bg);box-shadow:var(--shadow);backdrop-filter:blur(10px)}
+.hero::after{content:"";position:absolute;inset:auto -8rem -11rem auto;width:28rem;height:28rem;border-radius:50%;background:linear-gradient(135deg,var(--accent-soft),var(--accent-soft-2));pointer-events:none}
+.hero>*,.hero-card{min-width:0}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;width:max-content;padding:6px 11px;border:1px solid var(--accent-line);border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);font-weight:700;font-size:.82rem;letter-spacing:.02em;text-transform:uppercase}
+.hero h1{margin:16px 0 8px;font-size:clamp(2.2rem,6vw,4.9rem);line-height:.94;letter-spacing:-.065em}
+.subtitle{max-width:760px;margin:0;color:var(--muted);font-size:clamp(1.05rem,1.8vw,1.35rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-actions .button{max-width:100%}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;background:var(--button-bg);color:var(--ink);font-weight:750;font-size:.94rem;text-decoration:none;cursor:pointer;font-family:inherit;transition:transform 160ms ease,border-color 160ms ease,background 160ms ease}
+.button:hover,.button:focus-visible{transform:translateY(-1px);border-color:var(--accent-line-strong);outline:none}
+.button.primary{background:var(--ink);color:var(--inverse-ink);border-color:var(--ink)}
+.hero-card{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;gap:18px;padding:24px;border:1px solid var(--line);border-radius:24px;background:var(--hero-card-bg)}
+.hero-card h2{margin:0;font-size:.88rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.metric-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.metric{min-height:116px;padding:16px;border:1px solid var(--line);border-radius:18px;background:var(--surface-strong)}
+.metric strong{display:block;font-size:1.75rem;line-height:1;letter-spacing:-.05em;color:var(--accent-ink)}
+.metric span{display:block;margin-top:8px;color:var(--muted);font-size:.9rem}
+
+/* TABS */
+.tabs-wrap{position:sticky;top:0;z-index:20;margin:26px 0 20px;padding:10px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--tabsbar-bg);backdrop-filter:blur(14px);box-shadow:var(--shadow-tabs)}
+.tabs{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:2px}
+.tab{appearance:none;flex:1 0 auto;min-width:max-content;white-space:nowrap;border:0;border-radius:999px;padding:.82rem .9rem;background:transparent;color:var(--muted);font:inherit;font-weight:800;cursor:pointer;transition:background 160ms ease,color 160ms ease}
+.tab:hover{background:var(--tab-hover-bg);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--inverse-ink);box-shadow:var(--shadow-tab-selected)}
+
+/* TOOLS */
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.search{min-width:min(100%,360px);flex:1;border:1px solid var(--line);border-radius:999px;background:var(--search-bg);padding:.82rem 1rem;font:inherit;color:var(--ink)}
+.search:focus{outline:3px solid var(--focus-ring);border-color:var(--accent-line-strong)}
+.search-status{min-height:1.4em;margin:0 0 14px;padding:0 4px;color:var(--muted);font-size:.92rem;font-weight:600}
+.search-status.no-results{color:var(--accent-ink)}
+mark{background:var(--mark-bg);border-radius:.25rem;padding:0 .12rem}
+
+/* PANELS / CARDS */
+.panel{display:none;animation:fadeUp 220ms ease both}
+.panel.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.grid>*{min-width:0}
+.card{padding:24px;border:1px solid var(--line);border-radius:var(--radius-md);background:var(--surface);box-shadow:var(--shadow-card);backdrop-filter:blur(8px)}
+.span-4{grid-column:span 4}.span-5{grid-column:span 5}.span-6{grid-column:span 6}
+.span-7{grid-column:span 7}.span-8{grid-column:span 8}.span-12{grid-column:span 12}
+.card h2,.card h3{margin:0 0 10px;line-height:1.1;letter-spacing:-.035em}
+.card h2{font-size:clamp(1.5rem,2.3vw,2.2rem)}
+.card h3{font-size:1.2rem}
+.section-note{color:var(--muted);margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;background:var(--chip-bg);color:var(--ink);font-weight:700;font-size:.88rem}
+ul{margin:10px 0 0;padding-left:1.1rem}
+li+li{margin-top:8px}
+
+/* EXPERIENCE */
+.timeline{display:grid;gap:16px}
+.role{position:relative;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2)}
+.role-head{display:flex;justify-content:space-between;gap:18px;align-items:start;margin-bottom:10px}
+.role-head>*{min-width:0}
+.role .company,.education-card .company{color:var(--accent);font-weight:900;letter-spacing:-.035em;font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.02}
+.education-card .company{font-size:clamp(1.3rem,2.4vw,1.85rem);line-height:1.04;margin-bottom:6px}
+.role h3{margin:6px 0 4px;color:var(--ink);font-size:clamp(1rem,1.35vw,1.16rem);font-weight:760;letter-spacing:-.02em}
+.education-card .degree-title{color:var(--ink);font-size:clamp(1.02rem,1.35vw,1.2rem);font-weight:760;letter-spacing:-.02em;margin-bottom:6px}
+.date{flex:none;padding:.35rem .65rem;border-radius:999px;background:var(--accent-soft-2);color:var(--amber-ink);font-weight:850;font-size:.84rem;white-space:nowrap}
+.scope{margin:8px 0 0;color:var(--muted);font-size:.92rem;font-weight:600}
+.role-tags{margin:10px 0 12px}
+.role-tags .chip{padding:.34rem .58rem;background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent-deep);font-size:.78rem;font-weight:800}
+
+/* FUNCTIONAL RANGE */
+.fnlist{display:grid;gap:12px;margin-top:4px}
+.fnrow{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:6px 20px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface-2)}
+.fnrow b{color:var(--accent);font-weight:850;letter-spacing:-.02em;font-size:1rem}
+.fnrow span{color:var(--muted);font-size:.96rem}
+@media(max-width:700px){.fnrow{grid-template-columns:1fr;gap:4px}}
+
+/* PROGRAMS */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.filter{padding:.45rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--chip-bg);color:var(--ink);font:inherit;font-weight:700;font-size:.86rem;cursor:pointer;transition:border-color 160ms ease,background 160ms ease,color 160ms ease}
+.filter:hover{border-color:var(--accent-line-strong)}
+.filter[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent-line-strong);color:var(--accent-deep)}
+.filter .n{opacity:.6;font-weight:800;margin-left:6px;font-size:.78rem}
+.prog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.prog{display:flex;flex-direction:column;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2);animation:fadeUp 220ms ease both}
+.prog[hidden]{display:none}
+.prog small{color:var(--muted);font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:.72rem}
+.prog strong{display:block;margin:8px 0 8px;font-size:1.1rem;line-height:1.2;letter-spacing:-.028em}
+.prog p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.prog dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;font-size:.88rem}
+.prog dt{color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:.68rem;padding-top:3px}
+.prog dd{margin:0}
+.prog dd.result{color:var(--accent-deep);font-weight:750}
+.prog .role-tags{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+
+/* LINK-STYLE CARDS */
+.linkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.link-card{display:flex;flex-direction:column;gap:10px;height:100%;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2)}
+.link-card small{color:var(--accent);font-weight:800;letter-spacing:.05em;text-transform:uppercase;font-size:.72rem}
+.link-card strong{font-size:1.1rem;line-height:1.18;letter-spacing:-.025em}
+.link-card span{color:var(--muted);font-size:.95rem}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;padding:24px}
+  .span-4,.span-5,.span-6,.span-7,.span-8,.span-12{grid-column:span 12}
+  .role-head{flex-direction:column;gap:8px}
+  .date{width:max-content}
+}
+@media(max-width:560px){
+  .shell{width:min(100% - 20px,var(--max));padding-bottom:36px}
+  .hero{padding:18px;border-radius:22px;gap:14px}
+  .eyebrow{width:100%;justify-content:center;text-align:center;font-size:.72rem;padding:6px 8px}
+  .hero h1{margin-top:14px;font-size:clamp(2.15rem,11.5vw,3.25rem);line-height:.98;letter-spacing:-.055em}
+  .subtitle{font-size:.98rem;line-height:1.45}
+  .hero-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:18px}
+  .hero-actions .button{width:100%;min-height:40px;padding:.58rem .65rem;font-size:.86rem}
+  .hero-actions .button.primary,.hero-actions #themeToggle{grid-column:span 2}
+  .hero-card{padding:14px;border-radius:18px}
+  .metric-stack{gap:8px}
+  .metric{min-height:auto;padding:11px;border-radius:14px}
+  .metric strong{font-size:1.28rem}
+  .metric span{margin-top:5px;font-size:.78rem;line-height:1.25}
+  .tab{padding:.72rem .82rem;font-size:.9rem}
+  .card{padding:18px}
+}
+@media(max-width:430px){
+  .tools{display:grid;grid-template-columns:1fr}
+  .search{min-width:0;width:100%}
+  .role,.prog{padding:16px}
+  ul{padding-left:1rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .panel,.prog{animation:none}
+  .button,.tab,.link-card{transition:none}
+  .button:hover,.button:focus-visible{transform:none}
+}
+@media print{
+  :root,html[data-theme="dark"]{--bg:#fff;--surface:#fff;--surface-strong:#fff;--surface-2:#fff;--hero-bg:#fff;--hero-card-bg:#fff;--chip-bg:#fff;--ink:#111827;--muted:#4b5563}
+  body{background:#fff}
+  .shell{width:100%;padding:0}
+  .hero,.card,.role,.prog,.link-card{box-shadow:none;break-inside:avoid;backdrop-filter:none}
+  .hero::after{display:none}
+  .tabs-wrap,.tools,.search-status,.filters,.hero-actions{display:none!important}
+  .panel{display:block!important;animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to resume content</a>
+
+<div class="shell">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div>
+      <span class="eyebrow">Supply chain • Technology &amp; AI • Transformation</span>
+      <h1>Michel Lustig Wilheim</h1>
+      <p class="subtitle">Yale MBA and hands-on engineer who owned supply chain, technology and transformation for a BRL 7bn retailer. Fifteen years across Accenture, C&amp;A Brazil and applied AI, from the business case through the code that ships.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="mailto:mikelw@outlook.com.br">Email me ↗</a>
+        <a class="button" href="https://www.linkedin.com/in/michel-wilheim" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="button" href="Resume_Michel_Lustig_Wilheim.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+        <button class="button" type="button" id="printBtn">Print PDF</button>
+        <button class="button" type="button" id="themeToggle" aria-pressed="true">☀️ Light mode</button>
+      </div>
+    </div>
+
+    <aside class="hero-card">
+      <h2>Selected Impact</h2>
+      <div class="metric-stack">
+        <div class="metric"><strong>BRL 107M</strong><span>Incremental revenue through a machine learning platform built by my team</span></div>
+        <div class="metric"><strong>~100M</strong><span>RFID items across 220 stores and 3 DCs</span></div>
+        <div class="metric"><strong>BRL 64M</strong><span>CAPEX 1.4x ROI in Year 1 of the RFID program</span></div>
+        <div class="metric"><strong>+100bp</strong><span>Alpha vs NASDAQ from an LLM system coded and deployed</span></div>
+      </div>
+    </aside>
+  </header>
+
+  <!-- ================= TABS ================= -->
+  <nav class="tabs-wrap" aria-label="Resume sections">
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-overview"   aria-controls="panel-overview"   aria-selected="true"  data-tab="overview">Overview</button>
+      <button class="tab" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false" data-tab="experience" tabindex="-1">Experience</button>
+      <button class="tab" role="tab" id="tab-programs"   aria-controls="panel-programs"   aria-selected="false" data-tab="programs"   tabindex="-1">Programs</button>
+      <button class="tab" role="tab" id="tab-tech"       aria-controls="panel-tech"       aria-selected="false" data-tab="tech"       tabindex="-1">Technology &amp; AI</button>
+      <button class="tab" role="tab" id="tab-education"  aria-controls="panel-education"  aria-selected="false" data-tab="education"  tabindex="-1">Education</button>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <div class="tools" aria-label="Resume tools">
+      <input id="resumeSearch" class="search" type="search" placeholder="Search this resume: RFID, S&amp;OP, machine learning, Accenture…" aria-label="Search resume content">
+      <button class="button" type="button" id="showAll">Show all sections</button>
+      <button class="button" type="button" id="backToTabs">Back to tabs</button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+
+    <!-- ================= OVERVIEW ================= -->
+    <section class="panel active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" data-panel="overview">
+      <div class="grid">
+        <article class="card span-7 searchable">
+          <h2>Strategy through to production</h2>
+          <p>At C&amp;A Brazil he owned supply chain and technology for 220 stores and 3 DCs with 10 direct reports, leading teams of 30+ across IT, operations, stores, finance, planning and vendors. Since 2024 he has been building and deploying AI systems directly, as a consultant and as a founder.</p>
+          <div class="chips" aria-label="Core strengths">
+            <span class="chip">S&amp;OP</span><span class="chip">Allocation &amp; replenishment</span><span class="chip">RFID traceability</span><span class="chip">WMS / TMS</span><span class="chip">Machine learning</span><span class="chip">LLM systems</span><span class="chip">CAPEX business cases</span><span class="chip">Change management</span>
+          </div>
+        </article>
+
+        <article class="card span-5 searchable">
+          <h2>Proof points</h2>
+          <ul>
+            <li>Built and launched an ML distribution and allocation platform over 130M+ products with a 15-person team: BRL 107M incremental revenue and 2.2x ROI within four months of go-live.</li>
+            <li>Ran a 30+ person cross-functional RFID program across 220 stores, 163 suppliers and 3 DCs: 1.4x ROI on BRL 64M CAPEX in Year 1. Runner-up, 2021 RFID Journal Awards.</li>
+            <li>Implemented S&amp;OP across planning and commercial and trained the full ~50-person planning organisation, establishing the foundation for the move to IBP.</li>
+            <li>Coded and deployed an LLM system running quantitative analysis, trading, reporting and client communication for a BRL 37M portfolio: +100bp alpha vs NASDAQ.</li>
+          </ul>
+        </article>
+
+        <article class="card span-12 searchable">
+          <h2>Functional range</h2>
+          <div class="fnlist">
+            <div class="fnrow"><b>Supply Chain &amp; Logistics</b><span>S&amp;OP · forecasting, allocation and replenishment · network and distribution strategy · WMS · DRP · TMS · item-level RFID · tax optimization · assortment maximization.</span></div>
+            <div class="fnrow"><b>Tech &amp; AI</b><span>Python (Pandas / NumPy) · SQL · machine / deep learning · computer vision · LLM systems (Hermes, Ollama) and AI agents (RAG, MCP) · cloud architecture (Azure, Supabase, Railway, Netlify) · API development · Power BI (DAX / ETL) · SAP HCM · AI-assisted development workflows (Claude Code, Cursor, Codex) · Microsoft Office, Project, VBA.</span></div>
+            <div class="fnrow"><b>Finance &amp; Accounting</b><span>Business case and ROI modelling · KPI architecture and monitoring · CAPEX · OPEX · discounted cash flow · valuation · M&amp;A.</span></div>
+            <div class="fnrow"><b>Project Management</b><span>Change management · PMO · waterfall · agile SCRUM · executive steering committees.</span></div>
+            <div class="fnrow"><b>Backoffice Operations</b><span>SAP HCM implementation · payroll shared services · BPO solution architecture and delivery · procure-to-pay automation · revenue cycle automation.</span></div>
+          </div>
+        </article>
+
+        <article class="card span-6 searchable">
+          <h3>Best-fit roles</h3>
+          <p>Supply Chain, Transformation, Operations Strategy, Management Consulting.</p>
+        </article>
+        <article class="card span-6 searchable">
+          <h3>Industry depth</h3>
+          <p>Retail, Manufacturing, Financial Services, Telecom, Maritime Logistics. Deliveries in Brazil, Europe and India.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" data-panel="experience">
+      <div class="grid">
+        <article class="card span-12">
+          <h2>Professional Experience</h2>
+          <p class="section-note">A progression from BPO solution architecture into large-scale retail transformation, and then into building the AI systems directly.</p>
+          <div class="timeline">
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Independent Consultant</div>
+                  <h3>Supply Chain, Automation &amp; Technology Transformation</h3>
+                  <p class="scope">Remote · advisory and hands-on delivery</p>
+                </div>
+                <span class="date">2024 – Present</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Operating diagnostics</span><span class="chip">LLM systems</span><span class="chip">EBITDA</span></div>
+              <ul>
+                <li>Paint manufacturer, BRL 200M revenue: led an operational diagnostic across operations, logistics, purchasing, finance, HR and sales, then built and sequenced a 60-initiative roadmap with named owners, projected to recover 10% of recurring revenue leakage and deliver 2-5% EBITDA improvement.</li>
+                <li>Financial services boutique: coded and deployed an LLM-based system automating quantitative strategy analysis, trading, reporting and client communication for a BRL 37M portfolio at a 20-client firm; +100bp alpha vs NASDAQ, adopted end to end.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">WM Vision</div>
+                  <h3>Co-Founder and CTO</h3>
+                  <p class="scope">Remote · product, architecture, hiring, go-to-market, investor reporting</p>
+                </div>
+                <span class="date">2025 – Present</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Computer vision</span><span class="chip">Pre-seed</span><span class="chip">0-to-1</span></div>
+              <ul>
+                <li>Built the company from zero and raised pre-seed capital from private investors; currently non-operating by agreement with investors.</li>
+                <li>Developed computer vision software measuring advertising audiences by gender, age, dwell time and attention direction; engineered backend and frontend on VMS and Supabase with custom APIs.</li>
+                <li>Repositioned the detection stack from out-of-home advertising to in-home elderly care monitoring, retaining the core model and cloud infrastructure.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">C&amp;A Brazil</div>
+                  <h3>Divisional Manager, Supply Chain Strategy, Transformation &amp; Technology</h3>
+                  <p class="scope">São Paulo · 220 stores · 3 DCs · BRL 7bn revenue · 10 direct reports · teams to 30+</p>
+                </div>
+                <span class="date">2020 – 2023</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">ML allocation</span><span class="chip">RFID</span><span class="chip">S&amp;OP</span><span class="chip">WMS / TMS</span></div>
+              <ul>
+                <li>Led a 15-person team to build and launch an ML-driven distribution and allocation platform covering 130M+ products: BRL 107M incremental revenue and 2.2x ROI within four months of go-live.</li>
+                <li>Directed a 30+ member cross-functional team (IT, operations, stores, finance, accounting, planning, sourcing and vendors) to deploy RFID across 220 stores, 163 suppliers and 3 DCs, roughly 100M products: 1.4x ROI on BRL 64M CAPEX in Year 1. Runner-up, 2021 RFID Journal Awards.</li>
+                <li>Implemented S&amp;OP across the planning and commercial organisation, defining the process, governance calendar and KPIs, and trained the full ~50-person planning department. Established the foundation for the move to IBP.</li>
+                <li>Defined process design, system requirements and vendor selection for the WMS and TMS at a new distribution centre, through go-live.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Accenture</div>
+                  <h3>Consultant, Supply Chain Analytics</h3>
+                  <p class="scope">São Paulo</p>
+                </div>
+                <span class="date">2019</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Forecasting</span><span class="chip">Machine learning</span></div>
+              <ul>
+                <li>Implemented custom forecasting and distribution machine learning software for a leading Brazilian fashion retailer, modelling 500M+ historical data points across 300+ stores, 500K+ SKUs, one textile plant and three distribution centres.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Lojas Renner</div>
+                  <h3>Summer Analytics Consultant, Digital Innovation</h3>
+                  <p class="scope">Porto Alegre</p>
+                </div>
+                <span class="date">2018</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Clustering</span><span class="chip">Assortment</span></div>
+              <ul>
+                <li>Built a K-means clustering algorithm segmenting stores by socioeconomic profile and sales performance, forming the basis of a new assortment strategy for 700 SKUs and USD 100M in annual sales.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Addunt Consulting</div>
+                  <h3>Senior Consultant</h3>
+                  <p class="scope">Rio de Janeiro</p>
+                </div>
+                <span class="date">2014 – 2017</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Shared services</span><span class="chip">SAP HCM</span><span class="chip">Team leadership</span></div>
+              <ul>
+                <li>Led the client relationship with a maritime services conglomerate as the first senior consultant on the Addunt team, growing a provisional 5-month contract into 3+ years of business while the firm scaled to 20 consultants; supervised a 4-person team redesigning certification and learning management processes, cutting implementation costs ~17%.</li>
+                <li>Designed the governance model for a client's USD 1.5M SAP HCM payroll implementation across a matrixed structure of 5,000 employees, five departments and six business units.</li>
+                <li>Managed the client's 20-person shared services centre team, coordinating operational excellence metrics and the implementation plan for 60+ features on the internal workflow platform.</li>
+                <li>Directed a 5-person team restructuring 150 HR payroll processes (USD 144M in annual payments) into a shared services centre, delivering USD 400K in annual savings, 3x the initial target.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Accenture</div>
+                  <h3>BPO Solution Architect Specialist</h3>
+                  <p class="scope">Bangalore, India · São Paulo &amp; Rio de Janeiro</p>
+                </div>
+                <span class="date">2013 – 2014</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Procure-to-pay</span><span class="chip">Solution architecture</span><span class="chip">Offshore delivery</span></div>
+              <ul>
+                <li>Architected the revenue cycle solutions for two new global BPO deals, yielding roughly USD 3M in annual profit for Accenture.</li>
+                <li>Led the business process reengineering of the procure-to-pay chain for a leading Brazilian telecommunications company; relocated to India to implement the new operating model at Accenture India.</li>
+                <li>Orchestrated 30+ quick wins and the design of a new workflow platform integrating operations across three cities, automating processes for ~30 FTEs, at a 90% cost reduction.</li>
+              </ul>
+            </div>
+
+            <div class="role searchable">
+              <div class="role-head">
+                <div>
+                  <div class="company">Accenture</div>
+                  <h3>Senior Risk Management Analyst</h3>
+                  <p class="scope">São Paulo</p>
+                </div>
+                <span class="date">2011 – 2013</span>
+              </div>
+              <div class="chips role-tags"><span class="chip">Risk management</span><span class="chip">Banking</span></div>
+              <ul>
+                <li>Identified the drivers behind USD 640M in operational losses for one of Brazil's leading consumer banks.</li>
+                <li>Drafted a risk-reduction initiatives roadmap for Accenture's partner-in-charge, informing recommendations delivered to the client.</li>
+              </ul>
+            </div>
+
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= PROGRAMS ================= -->
+    <section class="panel" id="panel-programs" role="tabpanel" aria-labelledby="tab-programs" data-panel="programs">
+      <div class="grid">
+        <article class="card span-12">
+          <h2>Selected Programs</h2>
+          <p class="section-note">Twelve programs, each with what it covered, what he owned and what came out. Filter by the business function you care about.</p>
+          <div class="filters" id="filters" role="group" aria-label="Filter programs by function"></div>
+          <div class="prog-grid" id="progGrid"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= TECHNOLOGY ================= -->
+    <section class="panel" id="panel-tech" role="tabpanel" aria-labelledby="tab-tech" data-panel="tech">
+      <div class="grid">
+        <article class="card span-12 searchable">
+          <h2>Technology &amp; AI</h2>
+          <p class="section-note">Not a sponsor of technology projects. The models, the APIs and the cloud architecture are his own work.</p>
+          <div class="linkgrid">
+            <div class="link-card"><small>Machine learning · In production</small><strong>Distribution and allocation engine</strong><span>Forecast to store-level allocation across 130M+ products, 220 stores and 3 DCs. Built with a 15-person team and run daily by the business.</span></div>
+            <div class="link-card"><small>LLM systems · Live</small><strong>Automated investment operations</strong><span>Quantitative strategy analysis, trade execution, reporting and client communication for a BRL 37M portfolio. Built on Hermes and Ollama with RAG and MCP agents.</span></div>
+            <div class="link-card"><small>Computer vision · Shipped</small><strong>Audience and presence detection</strong><span>Gender, age, dwell time and attention direction in real time. Backend and frontend on VMS and Supabase behind custom APIs, later repositioned to elderly care monitoring.</span></div>
+            <div class="link-card"><small>Forecasting · Delivered</small><strong>Demand and distribution models</strong><span>500M+ historical data points across 500K+ SKUs, 300+ stores, one textile plant and three DCs, delivered as custom software rather than a study.</span></div>
+          </div>
+        </article>
+
+        <article class="card span-7 searchable">
+          <h3>Technical stack</h3>
+          <div class="chips">
+            <span class="chip">Python (Pandas, NumPy)</span><span class="chip">SQL</span><span class="chip">Machine &amp; deep learning</span><span class="chip">Computer vision</span><span class="chip">Hermes / Ollama</span><span class="chip">RAG &amp; MCP agents</span><span class="chip">Azure</span><span class="chip">Supabase</span><span class="chip">Railway</span><span class="chip">Netlify</span><span class="chip">API development</span><span class="chip">Power BI (DAX, ETL)</span><span class="chip">SAP HCM</span><span class="chip">WMS / TMS / ERP / DRP</span><span class="chip">Claude Code</span><span class="chip">Cursor</span><span class="chip">Codex</span><span class="chip">VBA</span>
+          </div>
+        </article>
+
+        <article class="card span-5 searchable">
+          <h3>Current focus</h3>
+          <ul>
+            <li>Agentic systems that sit inside an operating process rather than beside it, with MCP and RAG in production.</li>
+            <li>Applying forecasting and allocation models to networks outside fashion retail.</li>
+            <li>AI-assisted engineering workflows as a way to compress delivery time on transformation programs.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="panel" id="panel-education" role="tabpanel" aria-labelledby="tab-education" data-panel="education">
+      <div class="grid">
+        <article class="card span-6 education-card searchable">
+          <div class="company">Yale School of Management</div>
+          <div class="degree-title">Master of Business Administration</div>
+          <p class="section-note" style="margin-bottom:0">Full-time MBA, 2017 – 2019.</p>
+          <ul>
+            <li>GMAT 720, 95th percentile.</li>
+            <li>Academic Distinction: Managing Groups and Teams, Accounting, Negotiation, Operations, Computer Science, Pricing Strategy, Software Management, Competitive Strategy, Supply Chain Management.</li>
+          </ul>
+        </article>
+        <article class="card span-6 education-card searchable">
+          <div class="company">Yeshiva University</div>
+          <div class="degree-title">B.S. Accounting and Finance</div>
+          <ul>
+            <li>Cum laude, 2011.</li>
+            <li>Scholarship recipient.</li>
+            <li>Dean's Award.</li>
+            <li>GPA 3.9.</li>
+            <li>Dean's List 2008, 2009, 2010.</li>
+          </ul>
+        </article>
+        <article class="card span-6 searchable">
+          <h3>Recognition</h3>
+          <p>Runner-up, 2021 RFID Journal Awards, for the item-level RFID deployment across C&amp;A Brazil.</p>
+        </article>
+        <article class="card span-6 searchable">
+          <h3>Languages</h3>
+          <div class="chips" style="margin-top:0"><span class="chip">Portuguese (native)</span><span class="chip">English (fluent)</span><span class="chip">Spanish (conversational)</span><span class="chip">Hebrew (intermediate)</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+/* ---------------- programs data ---------------- */
+const FN={sc:"Supply Chain & Logistics",tech:"Technology & AI",fin:"Finance & Accounting",
+proc:"Procurement & Sourcing",comm:"Commercial & Marketing",hr:"HR & People",out:"Outsourcing & Shared Services"};
+
+const P=[
+{k:"C&A Brazil · 2020-2023",t:"ML distribution and allocation platform",
+ d:"Allocation and replenishment rebuilt on a machine learning engine, from forecast through store-level distribution, and run daily by the business.",
+ s:"130M+ products · 220 stores · 3 DCs",r:"15-person team, business case through adoption",
+ res:"BRL 107M incremental revenue · 2.2x ROI in 4 months",f:["sc","tech","fin","comm"]},
+{k:"C&A Brazil · 2020-2023",t:"Item-level RFID across the retail network",
+ d:"Item-level traceability for cycle counting, picking and online and offline SKU visibility, with 163 suppliers onboarded to source tagging.",
+ s:"~100M items · 220 stores · 3 DCs · 163 suppliers",r:"30+ person cross-functional program run through steering committees",
+ res:"1.4x ROI on BRL 64M CAPEX in Year 1 · Runner-up, 2021 RFID Journal Awards",f:["sc","proc","fin","tech"]},
+{k:"C&A Brazil · 2020-2023",t:"S&OP operating model",
+ d:"Demand, supply, commercial and finance brought into one monthly cycle with defined owners, inputs and decision rights.",
+ s:"~50-person planning organisation · BRL 7bn business",r:"Process, governance calendar and KPI design; trained the full department",
+ res:"S&OP live across planning and commercial · foundation for IBP",f:["sc","comm","fin","hr"]},
+{k:"C&A Brazil · 2020-2023",t:"WMS and TMS at a new distribution centre",
+ d:"Receiving, put-away, picking and outbound transport designed for a greenfield site, with both systems selected and taken live.",
+ s:"New DC serving 220 stores",r:"Process design, system requirements and vendor selection, through go-live",
+ res:"WMS and TMS live with processes built around them",f:["sc","proc","tech"]},
+{k:"Accenture · 2019",t:"Demand forecasting and distribution engine",
+ d:"Forecast and distribution logic rebuilt for a national fashion retailer across plant, DCs and stores, delivered as custom software.",
+ s:"500M+ data points · 500K+ SKUs · 300+ stores · 3 DCs",r:"Analytics consultant: model build and implementation",
+ res:"Custom forecasting software running in the client's operation",f:["sc","tech"]},
+{k:"Lojas Renner · 2018",t:"Store segmentation and assortment strategy",
+ d:"Stores clustered by socioeconomic profile and sales performance, replacing a single national assortment plan.",
+ s:"700 SKUs · USD 100M in annual sales",r:"Built the K-means model the strategy was based on",
+ res:"New assortment strategy grounded in store clusters",f:["comm","tech","sc"]},
+{k:"Financial services boutique · 2024-present",t:"LLM system for quantitative strategy and reporting",
+ d:"Analysis, trade execution, reporting and client communication automated inside the firm's daily operating process, not beside it.",
+ s:"BRL 37M portfolio · 20-client firm",r:"Designed, coded and deployed; adopted end to end",
+ res:"+100bp alpha vs NASDAQ",f:["tech","fin","comm"]},
+{k:"WM Vision · 2025-present",t:"Computer vision audience measurement",
+ d:"Real-time detection of gender, age, dwell time and attention direction, on a stack later repositioned to elderly care monitoring.",
+ s:"Backend and frontend on VMS and Supabase with custom APIs",r:"Product, architecture, hiring, go-to-market and investor reporting",
+ res:"Pre-seed raised from private investors · product shipped",f:["tech","comm","fin","hr"]},
+{k:"Paint manufacturer · BRL 200M revenue · 2024",t:"Operational diagnostic and transformation roadmap",
+ d:"Full-company diagnostic across operations, logistics, purchasing, finance, HR and sales, turned into a sequenced roadmap with named owners.",
+ s:"60 initiatives · six functions in scope",r:"Led the diagnostic and built the roadmap",
+ res:"10% of recurring revenue leakage recoverable · 2-5% EBITDA improvement",f:["sc","proc","fin","hr","comm"]},
+{k:"Addunt Consulting · 2014-2017",t:"Payroll shared services centre and SAP HCM",
+ d:"150 payroll processes redesigned and lifted into a shared services centre, with SAP HCM implemented alongside the process work.",
+ s:"150 processes · USD 144M in annual payments",r:"Directed a 5-person team; led SAP HCM through go-live",
+ res:"USD 400K annual savings, 3x the initial target",f:["hr","out","fin","tech"]},
+{k:"Accenture · Bangalore, India · 2011-2014",t:"Procure-to-pay reengineering",
+ d:"Procure-to-pay redesigned end to end for a top telecom operator, from requisition through payment, with workflow automation on top.",
+ s:"~30 FTEs in scope · 30+ quick wins implemented",r:"Relocated to India to lead the reengineering",
+ res:"90% cost reduction in scope",f:["proc","out","tech","fin"]},
+{k:"Accenture · São Paulo · 2013-2014",t:"BPO solution architecture",
+ d:"Revenue cycle solutions architected for global BPO deals, from scope and staffing model through to pricing.",
+ s:"Global deals, revenue cycle scope",r:"Solution architect specialist",
+ res:"~USD 3M annual profit designed into the deal structures",f:["out","fin","tech"]}
+];
+
+const progGrid=document.getElementById('progGrid'), filters=document.getElementById('filters');
+let activeF='all';
+
+P.forEach((p,i)=>{
+  const el=document.createElement('div');
+  el.className='prog searchable'; el.dataset.i=i;
+  el.innerHTML='<small>'+p.k+'</small><strong>'+p.t+'</strong><p>'+p.d+'</p>'+
+    '<dl><dt>Scale</dt><dd>'+p.s+'</dd><dt>Role</dt><dd>'+p.r+'</dd><dt>Result</dt><dd class="result">'+p.res+'</dd></dl>'+
+    '<div class="chips role-tags">'+p.f.map(f=>'<span class="chip">'+FN[f]+'</span>').join('')+'</div>';
+  progGrid.appendChild(el);
+});
+
+function mkFilter(k,label,n){
+  const b=document.createElement('button');
+  b.className='filter'; b.type='button'; b.dataset.f=k;
+  b.setAttribute('aria-pressed',String(k===activeF));
+  b.innerHTML=label+'<span class="n">'+n+'</span>';
+  b.addEventListener('click',()=>{activeF=k;applyFilter();});
+  return b;
+}
+filters.appendChild(mkFilter('all','All programs',P.length));
+Object.keys(FN).forEach(k=>filters.appendChild(mkFilter(k,FN[k],P.filter(p=>p.f.includes(k)).length)));
+
+function applyFilter(){
+  filters.querySelectorAll('.filter').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===activeF)));
+  progGrid.querySelectorAll('.prog').forEach(el=>{
+    const p=P[+el.dataset.i];
+    el.hidden = !(activeF==='all'||p.f.includes(activeF));
+  });
+}
+
+/* ---------------- tabs ---------------- */
+const tabs=[...document.querySelectorAll('.tab')];
+const panels=[...document.querySelectorAll('.panel')];
+function selectTab(name,focus){
+  tabs.forEach(t=>{
+    const on=t.dataset.tab===name;
+    t.setAttribute('aria-selected',String(on));
+    t.tabIndex=on?0:-1;
+    if(on&&focus)t.focus();
+  });
+  panels.forEach(p=>p.classList.toggle('active',p.dataset.panel===name));
+  try{history.replaceState(null,'','#'+name);}catch(e){/* sandboxed preview */}
+}
+tabs.forEach(t=>t.addEventListener('click',()=>selectTab(t.dataset.tab,false)));
+document.querySelector('.tabs').addEventListener('keydown',e=>{
+  const i=tabs.findIndex(t=>t.getAttribute('aria-selected')==='true');
+  if(e.key==='ArrowRight'){e.preventDefault();selectTab(tabs[(i+1)%tabs.length].dataset.tab,true);}
+  if(e.key==='ArrowLeft'){e.preventDefault();selectTab(tabs[(i-1+tabs.length)%tabs.length].dataset.tab,true);}
+});
+let hash='';
+try{hash=(location.hash||'').replace('#','');}catch(e){}
+if(hash&&tabs.some(t=>t.dataset.tab===hash))selectTab(hash,false);
+
+document.getElementById('showAll').addEventListener('click',()=>{
+  panels.forEach(p=>p.classList.add('active'));
+  tabs.forEach(t=>t.setAttribute('aria-selected','false'));
+});
+document.getElementById('backToTabs').addEventListener('click',()=>{
+  document.getElementById('resumeSearch').value='';
+  runSearch('');
+  selectTab('overview',false);
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+
+/* ---------------- theme + print ---------------- */
+const themeBtn=document.getElementById('themeToggle');
+themeBtn.addEventListener('click',()=>{
+  const dark=document.documentElement.dataset.theme==='dark';
+  document.documentElement.dataset.theme=dark?'light':'dark';
+  themeBtn.textContent=dark?'🌙 Dark mode':'☀️ Light mode';
+  themeBtn.setAttribute('aria-pressed',String(!dark));
+});
+document.getElementById('printBtn').addEventListener('click',()=>window.print());
+
+/* ---------------- search ---------------- */
+const searchables=[...document.querySelectorAll('.searchable')];
+searchables.forEach(el=>el.dataset.html=el.innerHTML);
+const status=document.getElementById('searchStatus');
+
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function runSearch(q){
+  q=q.trim();
+  searchables.forEach(el=>{el.innerHTML=el.dataset.html;el.hidden=false;});
+  status.classList.remove('no-results');
+  if(q.length<2){
+    status.textContent='';
+    panels.forEach(p=>p.classList.remove('active'));
+    const cur=tabs.find(t=>t.getAttribute('aria-selected')==='true');
+    document.querySelector('.panel[data-panel="'+(cur?cur.dataset.tab:'overview')+'"]').classList.add('active');
+    applyFilter();
+    return;
+  }
+  panels.forEach(p=>p.classList.add('active'));
+  tabs.forEach(t=>t.setAttribute('aria-selected','false'));
+  const re=new RegExp('('+esc(q)+')','gi');
+  let hits=0;
+  searchables.forEach(el=>{
+    const match=el.textContent.toLowerCase().includes(q.toLowerCase());
+    el.hidden=!match;
+    if(!match)return;
+    hits++;
+    const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+    const nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    nodes.forEach(n=>{
+      if(!re.test(n.nodeValue)){re.lastIndex=0;return;}
+      re.lastIndex=0;
+      const span=document.createElement('span');
+      span.innerHTML=n.nodeValue.replace(re,'<mark>$1</mark>');
+      n.parentNode.replaceChild(span,n);
+    });
+  });
+  if(hits===0){status.textContent='No matches for "'+q+'". Try RFID, S&OP, Accenture or machine learning.';status.classList.add('no-results');}
+  else{status.textContent=hits+(hits===1?' section matches ':' sections match ')+'"'+q+'".';}
+}
+document.getElementById('resumeSearch').addEventListener('input',e=>runSearch(e.target.value));
+
+applyFilter();
+</script>
+</body>
+</html>
