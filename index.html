@@ -489,7 +489,7 @@ li+li{margin-top:8px}
       <div class="grid">
         <article class="card span-12">
           <h2>Selected Programs</h2>
-          <p class="section-note">Twelve programs, each with what it covered, what he owned and what came out. Filter by the business function you care about.</p>
+          <p class="section-note">Thirteen programs, each with what it covered, what he owned and what came out. Filter by the business function you care about.</p>
           <div class="filters" id="filters" role="group" aria-label="Filter programs by function"></div>
           <div class="prog-grid" id="progGrid"></div>
         </article>
@@ -501,7 +501,6 @@ li+li{margin-top:8px}
       <div class="grid">
         <article class="card span-12 searchable">
           <h2>Technology &amp; AI</h2>
-          <p class="section-note">Not a sponsor of technology projects. The models, the APIs and the cloud architecture are his own work.</p>
           <div class="linkgrid">
             <div class="link-card"><small>Machine learning · In production</small><strong>Distribution and allocation engine</strong><span>Forecast to store-level allocation across 130M+ products, 220 stores and 3 DCs. Built with a 15-person team and run daily by the business.</span></div>
             <div class="link-card"><small>LLM systems · Live</small><strong>Automated investment operations</strong><span>Quantitative strategy analysis, trade execution, reporting and client communication for a BRL 37M portfolio. Built on Hermes and Ollama with RAG and MCP agents.</span></div>
@@ -513,7 +512,7 @@ li+li{margin-top:8px}
         <article class="card span-7 searchable">
           <h3>Technical stack</h3>
           <div class="chips">
-            <span class="chip">Python (Pandas, NumPy)</span><span class="chip">SQL</span><span class="chip">Machine &amp; deep learning</span><span class="chip">Computer vision</span><span class="chip">Hermes / Ollama</span><span class="chip">RAG &amp; MCP agents</span><span class="chip">Azure</span><span class="chip">Supabase</span><span class="chip">Railway</span><span class="chip">Netlify</span><span class="chip">API development</span><span class="chip">Power BI (DAX, ETL)</span><span class="chip">SAP HCM</span><span class="chip">WMS / TMS / ERP / DRP</span><span class="chip">Claude Code</span><span class="chip">Cursor</span><span class="chip">Codex</span><span class="chip">VBA</span>
+            <span class="chip">Python (Pandas, NumPy)</span><span class="chip">SQL</span><span class="chip">Machine &amp; deep learning</span><span class="chip">Computer vision</span><span class="chip">Hermes / Ollama</span><span class="chip">RAG &amp; MCP agents</span><span class="chip">Azure</span><span class="chip">Supabase</span><span class="chip">Railway</span><span class="chip">Netlify</span><span class="chip">API development</span><span class="chip">Power BI (DAX, ETL)</span><span class="chip">SAP HCM</span><span class="chip">WMS / TMS / ERP / DRP</span><span class="chip">Claude Code</span><span class="chip">Cursor</span><span class="chip">Codex</span><span class="chip">Microsoft Office</span><span class="chip">Microsoft Project</span><span class="chip">VBA</span>
           </div>
         </article>
 
@@ -591,9 +590,9 @@ const P=[
  s:"500M+ data points · 500K+ SKUs · 300+ stores · 3 DCs",r:"Analytics consultant: model build and implementation",
  res:"Custom forecasting software running in the client's operation",f:["sc","tech"]},
 {k:"Lojas Renner · 2018",t:"Store segmentation and assortment strategy",
- d:"Stores clustered by socioeconomic profile and sales performance, replacing a single national assortment plan.",
- s:"700 SKUs · USD 100M in annual sales",r:"Built the K-means model the strategy was based on",
- res:"New assortment strategy grounded in store clusters",f:["comm","tech","sc"]},
+ d:"Stores clustered by socioeconomic profile and sales performance, enabling segment-targeted marketing campaigns and replacing a single national assortment plan; the fragrances forecasting model was rebuilt in parallel, turning a negative ROI positive.",
+ s:"700 SKUs · USD 100M in annual sales",r:"Built the K-means model and redesigned the fragrances forecasting model",
+ res:"New assortment strategy grounded in store clusters · fragrances ROI turned positive",f:["comm","tech","sc"]},
 {k:"Financial services boutique · 2024-present",t:"LLM system for quantitative strategy and reporting",
  d:"Analysis, trade execution, reporting and client communication automated inside the firm's daily operating process, not beside it.",
  s:"BRL 37M portfolio · 20-client firm",r:"Designed, coded and deployed; adopted end to end",
@@ -607,17 +606,21 @@ const P=[
  s:"60 initiatives · six functions in scope",r:"Led the diagnostic and built the roadmap",
  res:"10% of recurring revenue leakage recoverable · 2-5% EBITDA improvement",f:["sc","proc","fin","hr","comm"]},
 {k:"Addunt Consulting · 2014-2017",t:"Payroll shared services centre and SAP HCM",
- d:"150 payroll processes redesigned and lifted into a shared services centre, with SAP HCM implemented alongside the process work.",
- s:"150 processes · USD 144M in annual payments",r:"Directed a 5-person team; led SAP HCM through go-live",
+ d:"150 payroll processes redesigned and lifted into a shared services centre; designed the governance model for a USD 1.5M SAP HCM implementation and managed the client's 20-person shared services team, including 60+ features on the internal workflow platform.",
+ s:"150 processes · USD 144M in annual payments · 5,000 employees on SAP HCM",r:"Directed a 5-person restructuring team; designed SAP HCM governance; managed the 20-person shared services team",
  res:"USD 400K annual savings, 3x the initial target",f:["hr","out","fin","tech"]},
-{k:"Accenture · Bangalore, India · 2011-2014",t:"Procure-to-pay reengineering",
+{k:"Accenture · Bangalore, India · 2013-2014",t:"Procure-to-pay reengineering",
  d:"Procure-to-pay redesigned end to end for a top telecom operator, from requisition through payment, with workflow automation on top.",
  s:"~30 FTEs in scope · 30+ quick wins implemented",r:"Relocated to India to lead the reengineering",
  res:"90% cost reduction in scope",f:["proc","out","tech","fin"]},
 {k:"Accenture · São Paulo · 2013-2014",t:"BPO solution architecture",
  d:"Revenue cycle solutions architected for global BPO deals, from scope and staffing model through to pricing.",
  s:"Global deals, revenue cycle scope",r:"Solution architect specialist",
- res:"~USD 3M annual profit designed into the deal structures",f:["out","fin","tech"]}
+ res:"~USD 3M annual profit designed into the deal structures",f:["out","fin","tech"]},
+{k:"Accenture · São Paulo · 2011-2013",t:"Operational risk diagnostic for a consumer bank",
+ d:"Investigated the drivers behind large-scale operational losses at one of Brazil's leading consumer banks and translated the findings into a risk-reduction roadmap for the partner-in-charge.",
+ s:"USD 640M in operational losses analysed",r:"Senior risk management analyst",
+ res:"Risk-reduction roadmap delivered to Accenture's partner-in-charge",f:["fin"]}
 ];
 
 const progGrid=document.getElementById('progGrid'), filters=document.getElementById('filters');
